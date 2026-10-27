@@ -1,6 +1,6 @@
 # Amine Ait Elamiri
 
-I'm pursuing an MEng in Artificial Intelligence at the University of Cincinnati alongside telecommunications engineering studies at ENSEIRB-MATMECA. I'm looking for a Spring 2027 internship in machine learning, applied AI, signal processing, or data science.
+I'm pursuing an MEng in Artificial Intelligence at the University of Cincinnati alongside telecommunications engineering studies at ENSEIRB-MATMECA. I'm looking for a role in machine learning, applied AI, signal processing, or data science.
 
 ### Selected projects
 
