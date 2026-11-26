@@ -1,6 +1,6 @@
 # Amine Ait Elamiri
 
-I build audio ML and applied AI tools. My recent projects include a word detector for Moroccan rap and a planning app that lets teammates check each suggested task against the original assignment.
+I enjoy building software and working with machine learning. I like taking an idea far enough that I can try it out, see where it falls short, and figure out how to improve it.
 
 I'm pursuing an MEng in Artificial Intelligence at the University of Cincinnati and an engineering degree in telecommunications at ENSEIRB-MATMECA in France.
 
