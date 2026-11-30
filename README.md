@@ -14,6 +14,8 @@ I'm pursuing an MEng in Artificial Intelligence at the University of Cincinnati 
 
     <a href="https://amineaitelamiri.dev/projects/divide-and-concur/#project-film"><img src="https://amineaitelamiri.dev/assets/project-videos/divide-and-concur-walkthrough.jpg" width="420" alt="Watch the Divide &amp; Concur project walkthrough"></a>
 
+- [Pulse Monitor — optical heart rate sensing](https://github.com/Amine-AITELAMIRI/pulse-monitor) — Built a fingertip sensor that picks up each heartbeat from changes in reflected light. In a follow-up experiment on wrist recordings, I used the pulse waveform and wrist motion to flag unreliable heart rate estimates, then checked the readings against an ECG reference.
+  - **Tools:** Proteus, Python, and scikit-learn.
 - [Leaky-wave antenna research](https://github.com/Amine-AITELAMIRI/leaky-wave-mitacs-research) — MATLAB simulations of sensing, user-angle estimation, and communication allocation. The reported results are simulated, not hardware measurements.
   - **Tools:** MATLAB for antenna modeling, optimization, and simulation.
 - [Skin-lesion classification](https://github.com/Amine-AITELAMIRI/skin-lesion-classification) — CNN and ResNet18 image-classification experiments. The results are exploratory, not clinical validation.
